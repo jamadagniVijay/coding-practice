@@ -1,4 +1,9 @@
 ````Common Commands:
+UV Commands
+  pip list -> Lists all the python 
+  uv pip compile fraud-detection/requirements.in -o fraud-detection/requirements.txt
+
+
   run         Create and run a new container from an image
 			  Run a container using the image name nginx:1.28-alpine (not the image ID) and name it webapp.
 				 > docker run --name webapp nginx:1.28-alpine
